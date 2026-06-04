@@ -1,0 +1,6 @@
+{
+  "name": "Sweet Orbit - 田曦薇·全能宇宙档案",
+  "description": "田曦薇个人及作品交互式星系档案，包含戏剧作品、全能维度、里程碑记录及实时星能监测。基于物理学布局并包含轻量级交互界面。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
